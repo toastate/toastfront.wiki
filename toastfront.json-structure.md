@@ -15,3 +15,5 @@ This is the toastfront configuration file
     - `redirect_404` (string) [default: ""] If set server will not respond with 404 on page not found and will instead respond with 200 and serve the provided path
     - `port` (int) [default: 9100] The port on which the server will listen
 - `builder_config` (object) Undocumented: still subject to modifications
+    - `html` (object)
+        - `vars_folder` (string:folder) [default: vars]  The html vars folder relative to the *html_directory* folder (mostly used for internationalization)
